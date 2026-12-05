@@ -259,6 +259,7 @@ Maintained by [Anton Babenko](https://github.com/antonbabenko), creator of [terr
 - [Run Security Scans on Terraform and OpenTofu with Trivy and GitHub Actions](https://janik6n.net/posts/run-security-scans-on-terraform-and-opentofu-project-with-trivy-and-github-actions/) - Step-by-step guide to automating Trivy misconfiguration scanning for Terraform and OpenTofu projects in GitHub Actions pipelines.
 - [Compliant Secrets with Terraform](https://infrahouse.com/blog/2024-09-30-compliant-secrets/) - Patterns for managing secrets in Terraform without exposing sensitive values in state files, covering AWS Secrets Manager and compliant credential handling.
 - [ISO 27001 on AWS with Terraform](https://infrahouse.com/blog/2026-03-28-iso-27001-on-aws/) - Practical implementation of ISO 27001 controls on AWS infrastructure provisioned with Terraform, with control-to-resource mappings.
+- [Checkov in GitHub Actions: Fail PRs on New Terraform Issues](https://devtoolhub.com/checkov-in-github-actions-terraform/) - Runs Checkov 3.4.11 in a GitHub Actions job with a baseline so only new findings fail the pull request, and tests a case where the baseline hides a new unsafe resource.
 
 ### Conference Talks
 
