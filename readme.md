@@ -181,7 +181,6 @@ Maintained by [Anton Babenko](https://github.com/antonbabenko), creator of [terr
 
 - [Compliance Trestle](https://github.com/oscal-compass/compliance-trestle) - SDK and CLI for creating and validating OSCAL documents, part of the OSCAL Compass project.
 - [Lula](https://github.com/defenseunicorns/lula) - Tool for mapping OSCAL component definitions to live infrastructure for continuous compliance validation. 🏛️
-- [GovReady-Q](https://github.com/GovReady/govready-q) - Compliance-as-code platform for generating System Security Plans with OSCAL output. 🏛️
 
 ### Evidence Generation
 
