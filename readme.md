@@ -84,6 +84,7 @@ Maintained by [Anton Babenko](https://github.com/antonbabenko), creator of [terr
 - [CloudFormation Guard (cfn-guard)](https://github.com/aws-cloudformation/cloudformation-guard) - Policy-as-code DSL from AWS for writing rules that validate JSON and YAML data, including Terraform plan JSON and HCL configurations.
 - [Tirith](https://github.com/StackGuardian/tirith) - Policy framework for Terraform stacks that evaluates infrastructure configurations against compliance policies defined in JSON.
 - [pike](https://github.com/jamesWoolfenden/pike) - Scans Terraform and OpenTofu code to calculate the minimum IAM permissions required for deployment across AWS, GCP, and Azure.
+- [TFState Guard](https://github.com/gsailing19/tfstate-guard) - Free, 100% offline JetBrains IDE plugin that audits Terraform and OpenTofu `.tfstate` files for hardcoded secrets and CIS misconfigurations, with default masking and one-click redacted export.
 
 ### Terraform Testing
 
