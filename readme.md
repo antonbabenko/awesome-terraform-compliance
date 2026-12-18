@@ -84,6 +84,7 @@ Maintained by [Anton Babenko](https://github.com/antonbabenko), creator of [terr
 - [CloudFormation Guard (cfn-guard)](https://github.com/aws-cloudformation/cloudformation-guard) - Policy-as-code DSL from AWS for writing rules that validate JSON and YAML data, including Terraform plan JSON and HCL configurations.
 - [Tirith](https://github.com/StackGuardian/tirith) - Policy framework for Terraform stacks that evaluates infrastructure configurations against compliance policies defined in JSON.
 - [pike](https://github.com/jamesWoolfenden/pike) - Scans Terraform and OpenTofu code to calculate the minimum IAM permissions required for deployment across AWS, GCP, and Azure.
+- [asd-e8-cloud-compliance](https://github.com/MichaelZhuang521/asd-e8-cloud-compliance) - Checks Terraform `.tf` files, plan JSON, and state JSON (or live AWS and Azure accounts) against the Australian ASD Essential Eight and ISM cloud controls, with SARIF output for GitHub code scanning. 🏛️
 
 ### Terraform Testing
 
