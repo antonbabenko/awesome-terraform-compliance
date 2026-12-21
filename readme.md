@@ -189,6 +189,7 @@ Maintained by [Anton Babenko](https://github.com/antonbabenko), creator of [terr
 - [RegScale](https://regscale.com/) - Continuous compliance automation platform with OSCAL-native evidence management. 💲
 - [Yor](https://github.com/bridgecrewio/yor) - Automated IaC tagging tool that applies Git metadata, trace identifiers, and custom tags to Terraform resources for audit trail and ownership tracking.
 - [mapotf](https://github.com/Azure/mapotf) - Meta-programming tool for Terraform that matches and transforms HCL blocks, letting module authors inject governance patterns such as `ignore_changes` rules and private-endpoint wrappers across existing modules.
+- [oxid](https://github.com/ops0-ai/oxid) - Open-source Terraform and OpenTofu engine that records who or what started each run (person, CI job, or AI agent) and why, keeps state and run history in SQLite or PostgreSQL with read-only SQL queries, and exports run audit events over OpenTelemetry.
 
 ### Drift Detection
 
