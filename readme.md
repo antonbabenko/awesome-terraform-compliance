@@ -71,6 +71,7 @@ Maintained by [Anton Babenko](https://github.com/antonbabenko), creator of [terr
 - [Checkov](https://www.checkov.io/) - Static analysis tool with 1,000+ built-in policies covering CIS, SOC 2, HIPAA, PCI DSS, and NIST benchmarks for Terraform, CloudFormation, Kubernetes, and more.
 - [Trivy](https://trivy.dev/) - Security scanner for IaC misconfigurations, vulnerabilities, secrets, and licenses with Terraform HCL and plan support (absorbed tfsec).
 - [KICS](https://kics.io/) - Open-source scanner by Checkmarx with 1,900+ queries across Terraform, Ansible, Docker, and Kubernetes.
+- [Semgrep](https://semgrep.dev/) 🆓 - Static analysis with community and custom rules for Terraform and other IaC, detecting security misconfigurations and compliance violations.
 - [Snyk IaC](https://snyk.io/product/infrastructure-as-code-security/) - IaC security testing integrated with the Snyk developer security platform. 💲 🆓
 - [SonarQube IaC Analysis](https://github.com/SonarSource/sonar-iac) - SonarSource's IaC static analyzer covering Terraform, CloudFormation, Kubernetes, and Docker with security and quality rules.
 - [Drogon](https://github.com/filipi86/drogonsec) - High-performance open-source scanner combining SAST, SCA, secret detection, and IaC analysis for Terraform and other formats, built for CI/CD pipelines.
