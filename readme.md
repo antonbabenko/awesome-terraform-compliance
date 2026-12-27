@@ -228,7 +228,7 @@ Maintained by [Anton Babenko](https://github.com/antonbabenko), creator of [terr
 - [Spacelift](https://spacelift.io/) - Terraform and OpenTofu automation platform with built-in OPA policy evaluation on plans, drift detection, and custom policy frameworks. 💲 🆓
 - [env0](https://www.env0.com/) - Terraform and OpenTofu automation platform with OPA and Checkov policy integration, cost governance, and environment lifecycle management. 💲 🆓
 - [Scalr](https://scalr.com/) - Terraform automation platform with OPA policy enforcement and hierarchical policy inheritance across organizations, accounts, and environments. 💲 🆓
-- [Terrateam](https://terrateam.io/) - GitOps-based Terraform and OpenTofu automation via GitHub and GitLab pull requests, with OPA policy enforcement, drift detection, and access controls. 💲 🆓
+- [Stategraph](https://stategraph.com/) - Open-source Terraform and OpenTofu automation (formerly Terrateam) that runs plan and apply from GitHub and GitLab pull requests, with OPA, Conftest, and Checkov policy checks, drift detection, and access controls. 💲 🆓
 - [StackGuardian](https://stackguardian.io/) - Terraform and OpenTofu automation platform with OPA and Checkov policy enforcement built into every run, drift detection, and role-based access controls across environments. 💲 🆓
 - [OTF](https://github.com/leg100/otf) - Open-source alternative to Terraform Enterprise with SSO, team management, and agent support, no per-resource pricing.
 - [Terrakube](https://docs.terrakube.io) - Open-source Terraform automation platform with custom workflow definitions, identity provider integration via DEX, and pluggable compliance tool hooks.
