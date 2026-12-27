@@ -18,7 +18,6 @@ exclude = [
   "^https://web\\.archive\\.org/.*",
   "^https://medium\\.com/.*",
   "^https://steampipe\\.io/.*",
-  "^https://academy\\.styra\\.com/.*",
   "^https://drata\\.com/.*",
 ]
 

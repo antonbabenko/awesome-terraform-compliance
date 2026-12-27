@@ -173,7 +173,6 @@ Maintained by [Anton Babenko](https://github.com/antonbabenko), creator of [terr
 ### NIST and FedRAMP
 
 - [OSCAL (Open Security Controls Assessment Language)](https://pages.nist.gov/OSCAL/) - Machine-readable compliance format by NIST for expressing security control implementations. 🏛️
-- [FedRAMP Authorization Boundary Guidance](https://demo.fedramp.gov/resources/documents/CSP_A_FedRAMP_Authorization_Boundary_Guidance.pdf) - FedRAMP guidance on defining cloud system boundaries, directly relevant to scoping Terraform-managed infrastructure for federal authorization. 🏛️
 
 ## Evidence and Audit
 
@@ -279,7 +278,6 @@ Maintained by [Anton Babenko](https://github.com/antonbabenko), creator of [terr
 
 ### Courses
 
-- [Styra Academy](https://academy.styra.com/) - Free courses on OPA, Rego, and policy-as-code for infrastructure and application authorization.
 - [HashiCorp Sentinel Training](https://developer.hashicorp.com/sentinel/tutorials) - Official tutorials for writing Sentinel policies in Terraform Cloud/Enterprise.
 
 ### Newsletters
