@@ -277,6 +277,7 @@ Maintained by [Anton Babenko](https://github.com/antonbabenko), creator of [terr
 ### Courses
 
 - [HashiCorp Sentinel Training](https://developer.hashicorp.com/sentinel/tutorials) - Official tutorials for writing Sentinel policies in Terraform Cloud/Enterprise.
+- [RansomLeak Terraform Security Exercises](https://ransomleak.com/catalogue/cloud-security/#infrastructure-as-code-security) - Browser-based exercises on Terraform risks such as secrets in state, plan output leaks, unpinned modules, and drift, each covering the attack and the fix. 💲 🆓
 
 ### Newsletters
 
